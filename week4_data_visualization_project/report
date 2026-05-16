@@ -1,0 +1,21 @@
+# Sales Data Analysis Project
+
+## Objective
+Analyze e-commerce sales data and visualize insights using Python.
+
+## Tools Used
+- Python
+- Pandas
+- Matplotlib
+
+## Key Insights
+- Best selling product is identified
+- Total sales calculated
+- Product-wise distribution visualized
+
+## Charts Created
+1. Bar Chart - Sales by Product
+2. Pie Chart - Sales Distribution
+
+## Conclusion
+This project demonstrates basic data analysis and visualization skills using Python.
